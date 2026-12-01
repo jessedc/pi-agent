@@ -23,7 +23,7 @@
 #   docker buildx imagetools inspect node:24-bookworm-slim
 #
 # .github/dependabot.yml bumps it as a reviewable pull request.
-FROM node:24-bookworm-slim@sha256:ba849c60be29959425b8734d57b8b4b7d56f98edd9504c9af091d5281095a71e
+FROM node:25-bookworm-slim@sha256:81db02c4b671288a03915da9534dbd54f96d0e7c24d80ccc54f5b36b2e684370
 
 # Pinned: a floating agent can change tool and prompt behavior with no diff.
 # Review a new release, change this line, and rebuild through the Docker gate.
